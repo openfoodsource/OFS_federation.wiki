@@ -12,6 +12,7 @@ This page covers OFS website design and management.
  * [Supporting Pages](#supporting-pages)
 * [People coming to/using the website](#people-coming-tousing-the-website)
 * [Forums](#forums)
+* [Wiki](#wiki)
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
@@ -37,12 +38,13 @@ Each page should link to other relevant pages and dynamic content via categories
 
 ## Blog Categories
 Categories for blog posts should describe who is writing and why. They are not mutually exclusive and can overlap.  For example, "Support / Announcement" or "Food Hub / Support" or "Announcement / Food Hub" or "Developer / Software" or "Developer / Services"
-	Consider integrating with Groups and Forums. 
+
+Consider integrating with Groups and Forums.  We'll use these to maintain a dynamic changelog for OFS versions, for example, linked from static pages such as Download and Learn About OFS
 
 ### Proposed categories
 Announcements -- official news and updates, such as version releases, official decisions, etc
 Support -- helpful information for Federation members or other OFS users
-Developer -- information from OFS software developers, such as new OFS version releases, bug fixes, decision notes
+Developer -- information from OFS software developers, such as new OFS version releases, bug fixes, changelogs, etc
 Food Hub -- information from OFS food hubs, such as tips, tricks, strategies, project writeups, etc
 Federation -- articles concerning the Federation itself, written by Federation members
 Products and Services
@@ -87,3 +89,6 @@ Forum categories should address both "who" and "what"
 	Example:  Federation Members -- discussions and decisions between user-members and developer-members about the Federation and its Products and Services
 	Example:  Community Support -- for OFS users needing and giving help to others
 The front page should have code of contact / forum participation information
+
+#Wiki
+My hunch is we'll want another less-technical wiki integrated into the website and user login for any OFS product/service user-specific help info, if we expect users to also be contributing to documentation. or perhaps they can contribute via the forums and a google doc or the like, such as this:  https://wordpress.org/plugins/buddypress-docs/
