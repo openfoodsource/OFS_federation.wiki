@@ -2,15 +2,16 @@
 This page covers OFS website design and management.
 
 **Table of contents**
-  [Website purpose](#website-purpose)
-  [Page naming and structuring](#page-naming-and-structuring)
-   [Proposed naming and structure](#proposed-naming-and-structure)
-  [Blog Categories](#blog-categories)
-   [Proposed categories](#proposed-categories)
-  [Front page purpose](#Front-page-purpose)
-   [Supporting Pages](#Supporting-Pages)
-  [People coming to/using the website](#People-coming-tousing-the-website)
-  [Forums](#Forums)
+  
+* [Website purpose](#website-purpose)
+* [Page naming and structuring](#page-naming-and-structuring)
+ * [Proposed naming and structure](#proposed-naming-and-structure)
+* [Blog Categories](#blog-categories)
+ * [Proposed categories](#proposed-categories)
+* [Front page purpose](#front-page-purpose)
+ * [Supporting Pages](#supporting-pages)
+* [People coming to/using the website](#people-coming-tousing-the-website)
+* [Forums](#forums)
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
