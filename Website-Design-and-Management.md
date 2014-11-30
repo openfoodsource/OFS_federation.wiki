@@ -1,0 +1,80 @@
+# Website Design Specs
+This page covers OFS website design and management.
+
+**Table of contents**
+(unsure how to generate this)
+
+## Website purpose
+The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
+	
+Static = page, dynamic = category
+
+## Page naming and structuring
+I like to name pages by actions site users might take.
+
+### Proposed naming and structure
+	Learn more
+		About the Federation (orgs and people involved; history)
+		About OFS Products and Services (benefits and value to local food movement)
+	Get involved
+		Use OFS solutions > Register / Login
+			Download
+		Join the Federation > users and developers
+	Get Support
+		from the Wiki
+		from the Forum
+	Contact us
+
+Each page should link to other relevant pages and dynamic content via categories.  Every page ALWAYS links to any pages that nest underneath it, even if only to serve as a short description / navigation table.  Some research indicates that scrolling down is just as valuable as clicking and can make websites much more simple to navigate.  So several pages may have their own table of contents based on headings and "back to top" navigation system.
+
+## Blog Categories
+Categories for blog posts should describe who is writing and why. They are not mutually exclusive and can overlap.  For example, "Support / Announcement" or "Food Hub / Support" or "Announcement / Food Hub" or "Developer / Software" or "Developer / Services"
+	Consider integrating with Groups and Forums. 
+
+### Proposed categories
+Announcements -- official news and updates, such as version releases, official decisions, etc
+Support -- helpful information for Federation members or other OFS users
+Developer -- information from OFS software developers, such as new OFS version releases, bug fixes, decision notes
+Food Hub -- information from OFS food hubs, such as tips, tricks, strategies, project writeups, etc
+Federation -- articles concerning the Federation itself, written by Federation members
+Products and Services
+	Software
+	Federation services
+
+## Front page purpose
+The front page needs to quickly direct a variety of people wherever they want or need to go.
+	1. show project activity.  display / link to latest activity reports (blog posts, facebook, email/forum discussions, GitHub activity, etc)
+	2a. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
+		current and prospective OFS users
+		current and prospective food hubs
+		open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
+	2b. and direct them very quickly and easily to next steps they want to take
+		current OFS users:  login to download latest and access support resources; login for users of hosted services
+		prospective OFS users and food hubs:  how OFS and the Federation can benefit them; NGFN technology assessment tools; next steps (download / demo); other (technology / food hub / food cooperative) resources (hosted or linked)
+		Prospective FLOSS developers:  learn more about the OFS philosophy and guiding principles; become an OFS developer
+
+### Supporting Pages
+  1. a history page w/blog link to development announcements (WP uses "categories" or "tags" for this purpose), and
+  2. a page with software pictures and explanations (@guising already created that in an email).
+  3. a static mailing list registration (the list should link to an online, searchable issue archive) page as a gateway for downloading the latest stable version.  CAN THE FORUM SERVE AS AN EMAIL-BASED DISCUSSION/archive DEVICE?
+  4. Placeholder page for the demo and the hosted service, with a blog link to updates on those products and services as well
+  5. Placeholder page for other current/planned products and services (we can expand them out as necessary) w/links
+  6. a page showing who's involved (individuals and organizations; a few sentences describing what they do/roles in organization, why they're involved, how long)
+
+# People coming to/using the website
+    1. current/prospective developers
+        value proposition (earn money doing something that fits their ethical/value system?)
+        next steps: how to become an OFS developer; participate in development discussions via GitHub or Forums (perhaps we limit to GitHub); make announcements
+    2. prospective users / federation members
+        value propostion (looking for a solution to help make operating a local food hub easier, more cost-effective, user-friendly, etc? also the solution mirrors the ethics of the local food movement)
+        next steps: more info on products/services (pictures / descriptions / testimonials, demo), download/register, contact us
+    3. current users / prospective federation members
+        value proposition (what do they gain by becoming members?)
+        next steps: how to become a federation member
+    5. current OFS Federation members: these people will come to the website for support, use it to refer to others (word of mouth advertising), download the latest version, read the latest news/announcements
+    6. hosted service users will want a quick / easy way to login and work with their corner of shared hosted services
+
+#Forums
+Forum categories should address both "who" and "what"
+	Example:  Federation Members -- discussions and decisions between user-members and developer-members about the Federation and its Products and Services
+	Example:  Community Support -- for OFS users needing and giving help to others
