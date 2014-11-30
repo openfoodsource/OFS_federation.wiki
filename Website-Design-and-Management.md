@@ -2,7 +2,7 @@
 This page covers OFS website design and management.
 
 **Table of contents**
-(unsure how to generate this)
+  [Website purpose](#Website purpose)
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
