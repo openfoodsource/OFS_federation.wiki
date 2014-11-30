@@ -6,10 +6,9 @@ This page covers OFS website design and management.
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
-	
-Static = page, dynamic = category
 
 ## Page naming and structuring
+Static = page, dynamic = category
 I like to name pages by actions site users might take.
 
 ### Proposed naming and structure
