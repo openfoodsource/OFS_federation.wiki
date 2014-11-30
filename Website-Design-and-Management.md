@@ -2,7 +2,15 @@
 This page covers OFS website design and management.
 
 **Table of contents**
-  [Website purpose](#Website purpose)
+  [Website purpose](#website-purpose)
+  [Page naming and structuring](#page-naming-and-structuring)
+   [Proposed naming and structure](#proposed-naming-and-structure)
+  [Blog Categories](#blog-categories)
+   [Proposed categories](#proposed-categories)
+  [Front page purpose](#Front-page-purpose)
+   [Supporting Pages](#Supporting-Pages)
+  [People coming to/using the website](#People-coming-tousing-the-website)
+  [Forums](#Forums)
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
@@ -77,3 +85,4 @@ The front page needs to quickly direct a variety of people wherever they want or
 Forum categories should address both "who" and "what"
 	Example:  Federation Members -- discussions and decisions between user-members and developer-members about the Federation and its Products and Services
 	Example:  Community Support -- for OFS users needing and giving help to others
+The front page should have code of contact / forum participation information
