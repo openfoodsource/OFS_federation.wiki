@@ -91,4 +91,4 @@ Forum categories should address both "who" and "what"
 The front page should have code of contact / forum participation information
 
 #Wiki
-My hunch is we'll want another less-technical wiki integrated into the website and user login for any OFS product/service user-specific help info, if we expect users to also be contributing to documentation. or perhaps they can contribute via the forums and a google doc or the like, such as this:  https://wordpress.org/plugins/buddypress-docs/
+My hunch is we'll want another less-technical wiki integrated into the website and user login for any OFS product/service user-specific help info, if we expect users to also be contributing to documentation. or perhaps they can contribute via the forums and a google doc or the like, such as this:  https://wordpress.org/plugins/buddypress-docs/ and/or https://wordpress.org/plugins/auth0/ -- which supports Github single sign-on as well as PayPal and Dwolla!!
