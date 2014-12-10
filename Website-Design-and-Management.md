@@ -43,9 +43,13 @@ Consider integrating with Groups and Forums.  We'll use these to maintain a dyna
 
 ### Proposed categories
 Announcements -- official news and updates, such as version releases, official decisions, etc
+
 Support -- helpful information for Federation members or other OFS users
+
 Developer -- information from OFS software developers, such as new OFS version releases, bug fixes, changelogs, etc
+
 Food Hub -- information from OFS food hubs, such as tips, tricks, strategies, project writeups, etc
+
 Federation -- articles concerning the Federation itself, written by Federation members
 Products and Services
 	Software
