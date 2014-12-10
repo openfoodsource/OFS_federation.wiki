@@ -46,10 +46,12 @@ Consider integrating with Groups and Forums.  We'll use these to maintain a dyna
 * Support -- helpful information for Federation members or other OFS users
 * Developer -- information from OFS software developers, such as new OFS version releases, bug fixes, changelogs, etc
 * Food Hub -- information from OFS food hubs, such as tips, tricks, strategies, project writeups, etc
-* Federation -- articles concerning the Federation itself, written by Federation members
+* Federation -- information concerning the Federation itself, written by Federation members
 * Products and Services
 	* Software
 	* Federation services
+
+One principle is we might want to consider to further organize this list is just settle on primary categories of mutual exclusion and nest things that aren't mutually exclusive under them.
 
 ## Front page purpose
 The front page needs to quickly direct a variety of people wherever they want or need to go.
