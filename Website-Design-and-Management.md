@@ -51,9 +51,10 @@ Developer -- information from OFS software developers, such as new OFS version r
 Food Hub -- information from OFS food hubs, such as tips, tricks, strategies, project writeups, etc
 
 Federation -- articles concerning the Federation itself, written by Federation members
+
 Products and Services
-	Software
-	Federation services
+	* Software
+	* Federation services
 
 ## Front page purpose
 The front page needs to quickly direct a variety of people wherever they want or need to go.
