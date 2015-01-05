@@ -56,15 +56,16 @@ One principle is we might want to consider to further organize this list is just
 
 ## Front page purpose
 The front page needs to quickly direct a variety of people wherever they want or need to go.
-	1. show project activity.  display / link to latest activity reports (blog posts, facebook, email/forum discussions, GitHub activity, etc)
-	2. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
-		* current and prospective OFS users
-		* current and prospective food hubs
-		* open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
-	3. and direct them very quickly and easily to next steps they want to take
-		* current OFS users:  login to download latest and access support resources; login for users of hosted services
-		* prospective OFS users and food hubs:  how OFS and the Federation can benefit them; NGFN technology assessment tools; next steps (download / demo); other (technology / food hub / food cooperative) resources (hosted or linked)
-		* Prospective FLOSS developers:  learn more about the OFS philosophy and guiding principles; become an OFS developer
+
+1. show project activity.  display / link to latest activity reports (blog posts, facebook, email/forum discussions, GitHub activity, etc)
+2. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
+  * current and prospective OFS users
+  * current and prospective food hubs
+  * open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
+3. and direct them very quickly and easily to next steps they want to take
+  * current OFS users:  login to download latest and access support resources; login for users of hosted services
+  * prospective OFS users and food hubs:  how OFS and the Federation can benefit them; NGFN technology assessment tools; next steps (download / demo); other (technology / food hub / food cooperative) resources (hosted or linked)
+  * Prospective FLOSS developers:  learn more about the OFS philosophy and guiding principles; become an OFS developer
 
 ### Supporting Pages
   1. a history page w/blog link to development announcements (WP uses "categories" or "tags" for this purpose), and
