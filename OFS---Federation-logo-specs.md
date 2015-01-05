@@ -18,5 +18,5 @@ In general, we like a simple design that doesn't contain a ton of info that the 
 * We're looking for simple, symbolic or iconic connection or representation of the Federation's mission to provide "transparent technologies for local food networks."  The OFS software package for local food networks is one example product.
 * Potentially two interrelated logos:
   * Simple logo for OFS software first (Free (Libre) Open Source Software as the driving/organizing force between local food networks, with shared values of transparency, community and cooperation)
-  * Federation logo representing the Federation as a nurturing context or ecosystem for OFS software and other related, open technologies and resources.  Example using Samantha Hawkin's idea
+  * Federation logo representing the Federation as a nurturing context or ecosystem for OFS software and other related, open technologies and resources.  [Example using Samantha Hawkin's idea](https://drive.google.com/file/d/0B9c1Q8aF2PnYOGgxYkZTQnN1Z2c/view?usp=sharing)
 * Designers probably need to understand free (libre) open source software, the local food movement, and local food networks / food hubs (e.g,. how OFS operates as a virtual online farmer's market coordinating transactions between many different buyers and sellers)
