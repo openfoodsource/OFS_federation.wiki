@@ -13,6 +13,7 @@ This page covers OFS website design and management.
 * [People coming to/using the website](#people-coming-tousing-the-website)
 * [Forums](#forums)
 * [Wiki](#wiki)
+* [Website 1.0 milestone](#website-version-1.0-milestone)
 
 ## Website purpose
 The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
@@ -94,3 +95,12 @@ The front page should have code of contact / forum participation information
 
 #Wiki
 My hunch is we'll want another less-technical wiki integrated into the website and user login for any OFS product/service user-specific help info, if we expect users to also be contributing to documentation. or perhaps they can contribute via the forums and a google doc or the like, such as this:  https://wordpress.org/plugins/buddypress-docs/ and/or https://wordpress.org/plugins/auth0/ -- which supports Github single sign-on as well as PayPal and Dwolla!!
+
+#Website Version 1.0 Milestone
+<https://github.com/openfoodsource/OFS_federation/milestones/OFS.org%20wp.org%20v1.0>
+_each of the following should have their own issue in the milestone_
+* Finalize post categories
+* Facebook / Google + integration (auto-posting and widgets)
+* Post Roy’s Open Food article
+* Determine forums vs BuddyPress+BuddyPress-Docs (i.e., a collaborative workspace solution)
+* Determine Github integrations (e.g., all OFS users also have a github account; widgets)
