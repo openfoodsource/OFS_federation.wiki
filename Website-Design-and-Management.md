@@ -11,8 +11,7 @@ This page covers OFS website design and management.
 * [Front page purpose](#front-page-purpose)
  * [Supporting Pages](#supporting-pages)
 * [People coming to/using the website](#people-coming-tousing-the-website)
-* [Forums](#forums)
-* [Wiki](#wiki)
+* [User Groups](#user-groups)
 * [Website 1.0 milestone](#website-version-1.0-milestone)
 
 ## Website purpose
