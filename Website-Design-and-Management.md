@@ -74,6 +74,7 @@ The front page needs to quickly direct a variety of people wherever they want or
   4. Placeholder page for the demo and the hosted service, with a blog link to updates on those products and services as well
   5. Placeholder page for other current/planned products and services (we can expand them out as necessary) w/links
   6. a page showing who's involved (individuals and organizations; a few sentences describing what they do/roles in organization, why they're involved, how long)
+  7. how to start a food hub info page (via ethan's email to jim)
 
 # People coming to/using the website
     1. current/prospective developers
