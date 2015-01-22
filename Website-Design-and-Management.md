@@ -30,7 +30,7 @@ I like to name pages by actions site users might take.
 		Use OFS solutions > Register / Login
 			Download
 		Join the Federation > users and developers
-	Get Support
+	Get Support > Register / Login
 		from the Wiki
 		from the Forum
 	Contact us
@@ -70,11 +70,11 @@ The front page needs to quickly direct a variety of people wherever they want or
 ### Supporting Pages
   1. a history page w/blog link to development announcements (WP uses "categories" or "tags" for this purpose), and
   2. a page with software pictures and explanations (@guising already created that in an email).
-  3. a static mailing list registration (the list should link to an online, searchable issue archive) page as a gateway for downloading the latest stable version.  CAN THE FORUM SERVE AS AN EMAIL-BASED DISCUSSION/archive DEVICE?
+  3. a static registration page as a gateway for downloading the latest stable version.  
   4. Placeholder page for the demo and the hosted service, with a blog link to updates on those products and services as well
   5. Placeholder page for other current/planned products and services (we can expand them out as necessary) w/links
   6. a page showing who's involved (individuals and organizations; a few sentences describing what they do/roles in organization, why they're involved, how long)
-  7. how to start a food hub info page (via ethan's email to jim)
+  7. how to start a food hub info/resource page (via ethan's email to jim)
 
 # People coming to/using the website
     1. current/prospective developers
@@ -89,14 +89,15 @@ The front page needs to quickly direct a variety of people wherever they want or
     5. current OFS Federation members: these people will come to the website for support, use it to refer to others (word of mouth advertising), download the latest version, read the latest news/announcements
     6. hosted service users will want a quick / easy way to login and work with their corner of shared hosted services
 
-#Forums
+#User Groups
+Groups will control user access and permissions as well as BuddyPress collaborative spaces (wiki/docs and forums).  Developers, Steering Committee, Assistants/Volunteers, Users will all have (often-overlapping) groups.  All support will be "Community Support" from other users or developers.  Group admins can create and destroy forums and wiki structures as they see fit.  For example, the steering committee group admin may create a forum to discuss Federation services, a collaborative doc/wiki to develop Federation service criteria.
+
+Some standard site-wide forums should exist for user support for Federation Products and Federation Services (with specific forums under each, e.g,. for OFS, and then threads for particular issues/discussions).
+
 Forum categories should address both "who" and "what"
 	Example:  Federation Members -- discussions and decisions between user-members and developer-members about the Federation and its Products and Services
 	Example:  Community Support -- for OFS users needing and giving help to others
 The front page should have code of contact / forum participation information
-
-#Wiki
-My hunch is we'll want another less-technical wiki integrated into the website and user login for any OFS product/service user-specific help info, if we expect users to also be contributing to documentation. or perhaps they can contribute via the forums and a google doc or the like, such as this:  https://wordpress.org/plugins/buddypress-docs/ and/or https://wordpress.org/plugins/auth0/ -- which supports Github single sign-on as well as PayPal and Dwolla!!
 
 #Website Version 1.0 Milestone
 <https://github.com/openfoodsource/OFS_federation/milestones/OFS.org%20wp.org%20v1.0>
@@ -105,4 +106,4 @@ _each of the following should have their own issue in the milestone_
 * Facebook / Google + integration (auto-posting and widgets)
 * Post Roy’s Open Food article
 * Determine forums vs BuddyPress+BuddyPress-Docs (i.e., a collaborative workspace solution)
-* Determine Github integrations (e.g., all OFS users also have a github account; widgets)
+* Determine front page layout and final site structure (page map and dynamic content, links between)
