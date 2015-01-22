@@ -16,7 +16,7 @@ This page covers OFS website design and management.
 * [Website 1.0 milestone](#website-version-1.0-milestone)
 
 ## Website purpose
-The OFS Website provides a central access point, resource and communications hub for OFS, Federation and related information
+The OFS Website provides a central access point, resource, communications and collaboration hub for OFS, Federation and related information
 
 ## Page naming and structuring
 Static = page, dynamic = category
