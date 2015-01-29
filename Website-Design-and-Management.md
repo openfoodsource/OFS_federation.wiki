@@ -54,17 +54,17 @@ Consider integrating with Groups and Forums.  We'll use these to maintain a dyna
 One principle is we might want to consider to further organize this list is just settle on primary categories of mutual exclusion and nest things that aren't mutually exclusive under them.
 
 ## Front page purpose
-The front page needs to quickly direct a variety of people wherever they want or need to go.
+The front page needs to quickly direct a variety of people wherever they want or need to go.  In order of importance...
 
-1. show project activity.  display / link to latest activity reports (blog posts, facebook, email/forum discussions, GitHub activity, etc)
-2. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
+1. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
   * current and prospective OFS users
   * current and prospective food hubs
   * open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
-3. and direct them very quickly and easily to next steps they want to take
+2. and direct them very quickly and easily to next steps they want to take
   * current OFS users:  login to download latest and access support resources; login for users of hosted services
   * prospective OFS users and food hubs:  how OFS and the Federation can benefit them; NGFN technology assessment tools; next steps (download / demo); other (technology / food hub / food cooperative) resources (hosted or linked)
   * Prospective FLOSS developers:  learn more about the OFS philosophy and guiding principles; become an OFS developer
+3. show project activity.  display / link to latest activity reports (blog posts, facebook, email/forum discussions, GitHub activity, etc)
 
 ### Supporting Pages
   1. a history page w/blog link to development announcements (WP uses "categories" or "tags" for this purpose), and
