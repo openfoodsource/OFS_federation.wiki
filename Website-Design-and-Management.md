@@ -57,8 +57,8 @@ One principle is we might want to consider to further organize this list is just
 The front page needs to quickly direct a variety of people wherever they want or need to go.  In order of importance...
 
 1. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
+  * prospective OFS users
   * current OFS users
-  * prospective food hubs
   * open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
 2. and direct them very quickly and easily to next steps they want to take
   * current OFS users:  login to download latest and access support resources; login for users of hosted services
@@ -78,15 +78,15 @@ The front page needs to quickly direct a variety of people wherever they want or
 # People coming to/using the website
     1. current/prospective developers
         value proposition (earn money doing something that fits their ethical/value system?)
-        next steps: how to become an OFS developer; participate in development discussions via GitHub or Forums (perhaps we limit to GitHub); make announcements
+        next steps: how to become an OFS developer; participate in development discussions via GitHub or Forums (perhaps we limit to GitHub)
     2. prospective users / federation members
         value propostion (looking for a solution to help make operating a local food hub easier, more cost-effective, user-friendly, etc? also the solution mirrors the ethics of the local food movement)
         next steps: more info on products/services (pictures / descriptions / testimonials, demo), download/register, contact us
     3. current users / prospective federation members
         value proposition (what do they gain by becoming members?)
         next steps: how to become a federation member
-    5. current OFS Federation members: these people will come to the website for support, use it to refer to others (word of mouth advertising), download the latest version, read the latest news/announcements
-    6. hosted service users will want a quick / easy way to login and work with their corner of shared hosted services
+    4. current OFS Federation members: these people will come to the website for support, use it to refer to others (word of mouth advertising), download the latest version, read the latest news/announcements
+    5. hosted service users (by default, Federation members?) will want a quick / easy way to login and work with their corner of shared hosted services
 
 #User Groups
 Groups will control user access and permissions as well as BuddyPress collaborative spaces (wiki/docs and forums).  Developers, Steering Committee, Assistants/Volunteers, Users will all have (often-overlapping) groups.  All support will be "Community Support" from other users or developers.  Group admins can create and destroy forums and wiki structures as they see fit.  For example, the steering committee group admin may create a forum to discuss Federation services, a collaborative doc/wiki to develop Federation service criteria.
