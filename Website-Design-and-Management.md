@@ -57,8 +57,8 @@ One principle is we might want to consider to further organize this list is just
 The front page needs to quickly direct a variety of people wherever they want or need to go.  In order of importance...
 
 1. help site visitors determine very quickly whether OFS software and Federation are relevant/useful/interesting to them
-  * current and prospective OFS users
-  * current and prospective food hubs
+  * current OFS users
+  * prospective food hubs
   * open source software developers who wish to contribute transparent technologies to the local food movement (anyone else?)
 2. and direct them very quickly and easily to next steps they want to take
   * current OFS users:  login to download latest and access support resources; login for users of hosted services
