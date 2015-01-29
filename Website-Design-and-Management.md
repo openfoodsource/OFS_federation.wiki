@@ -12,7 +12,7 @@ This page covers OFS website design and management.
  * [Supporting Pages](#supporting-pages)
 * [People coming to/using the website](#people-coming-tousing-the-website)
 * [User Groups](#user-groups)
-* [Website 1.0 milestone](#website-version-1.0-milestone)
+* [Website 1.0 milestone](#website-1.0-milestone)
 
 ## Website purpose
 The OFS Website provides a central access point, resource, communications and collaboration hub for OFS, Federation and related information
@@ -98,11 +98,11 @@ Forum categories should address both "who" and "what"
 	Example:  Community Support -- for OFS users needing and giving help to others
 The front page should have code of contact / forum participation information
 
-#Website Version 1.0 Milestone
+#Website 1.0 Milestone
 <https://github.com/openfoodsource/OFS_federation/milestones/OFS.org%20wp.org%20v1.0>
 _each of the following should have their own issue in the milestone_
 * Finalize post categories
-* Facebook / Google + integration (auto-posting and widgets)
+* install Facebook / Google + integration plugins (auto-posting and widgets)
 * Post Roy’s Open Food article
-* Determine forums vs BuddyPress+BuddyPress-Docs (i.e., a collaborative workspace solution)
+* install [Commons in a Box](https://commonsinabox.org) (i.e., a collaborative workspace solution)
 * Determine front page layout and final site structure (page map and dynamic content, links between)
